@@ -2,7 +2,7 @@ name: Ownership
 
 on:
   push:
-    branches: [master, miyako-ping-ownership-audit]
+    branches: [main, miyako-ping-ownership-audit]
     paths:
       - '4D Plugin API/**'
       - '4DPlugin.cpp'
